@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<h2>File Upload + List</h2>
+
+<form method="POST" enctype="multipart/form-data">
+    <input type="file" name="file">
+    <button>Upload</button>
+</form>
+
+<h3>Files:</h3>
+
+{% for f in files %}
+    <p>{{ f }}</p>
+{% endfor %}
+
+</body>
+</html>
